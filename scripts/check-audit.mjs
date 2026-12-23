@@ -5,13 +5,7 @@ import { pathToFileURL } from 'node:url';
  * Advisories accepted for development tooling only. Each entry needs a reason and an expiry date, so it
  * is looked at again; dependencies that ship to production are never exempt (see `main`).
  */
-export const DEV_ONLY_ALLOWLIST = [
-  {
-    id: 'GHSA-vfj7-8cjw-p6xm',
-    reason: 'braces <= 3.0.3 has no patched release; it reaches the project only through eslint-config-next (lint), never the app bundle.',
-    expires: '2026-11-03',
-  },
-];
+export const DEV_ONLY_ALLOWLIST = [];
 
 const blockingSeverities = new Set(['high', 'critical']);
 
