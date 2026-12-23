@@ -88,6 +88,7 @@ Thiết lập `NEXT_PUBLIC_*` trong môi trường chạy lệnh build/deploy; c
 
 ## Tài liệu
 
+- [`docs/tong-quan-du-an.md`](docs/tong-quan-du-an.md): mô tả dự án, những gì đã làm và định hướng
 - [`docs/architecture.md`](docs/architecture.md)
 - [`docs/habit-framework-data-contract.md`](docs/habit-framework-data-contract.md)
 - [`docs/security-privacy.md`](docs/security-privacy.md)
